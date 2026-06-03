@@ -1,0 +1,61 @@
+Z:\barattieria\informatica 4D\Game\Game\bin\Debug\Game.exe.config
+Z:\barattieria\informatica 4D\Game\Game\bin\Debug\Game.exe
+Z:\barattieria\informatica 4D\Game\Game\bin\Debug\Game.pdb
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\MainWindow.g.cs
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\App.g.cs
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game_MarkupCompile.cache
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game_MarkupCompile.lref
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\MainWindow.baml
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.g.resources
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.Properties.Resources.resources
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.csproj.GenerateResource.cache
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.exe
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.pdb
+Z:\barattieria\informatica 4D\Game\Game\obj\Debug\Game.exe.config
+G:\Game\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+G:\Game\Game\obj\Debug\Game.exe.config
+G:\Game\Game\obj\Debug\MainWindow.g.cs
+G:\Game\Game\obj\Debug\Page1.g.cs
+G:\Game\Game\obj\Debug\App.g.cs
+G:\Game\Game\obj\Debug\Game_MarkupCompile.cache
+G:\Game\Game\obj\Debug\Game_MarkupCompile.lref
+G:\Game\Game\obj\Debug\Game.exe
+G:\Game\Game\obj\Debug\Game.pdb
+G:\Game\Game\bin\Debug\Game.exe.config
+G:\Game\Game\bin\Debug\Game.exe
+G:\Game\Game\bin\Debug\Game.pdb
+G:\Game\Game\obj\Debug\Page2.baml
+G:\Game\Game\obj\Debug\Page2.g.cs
+G:\Game\Game\obj\Debug\MainWindow.baml
+G:\Game\Game\obj\Debug\Page1.baml
+G:\Game\Game\obj\Debug\Game.g.resources
+G:\Game\Game\obj\Debug\Game.Properties.Resources.resources
+G:\Game\Game\obj\Debug\Game.csproj.GenerateResource.cache
+G:\Game\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+D:\Game\Game\obj\Debug\Game.csproj.AssemblyReference.cache
+D:\Game\Game\obj\Debug\Page2.baml
+D:\Game\Game\obj\Debug\MainWindow.g.cs
+D:\Game\Game\obj\Debug\Page1.g.cs
+D:\Game\Game\obj\Debug\Page2.g.cs
+D:\Game\Game\obj\Debug\App.g.cs
+D:\Game\Game\obj\Debug\Game_MarkupCompile.cache
+D:\Game\Game\obj\Debug\Game_MarkupCompile.lref
+D:\Game\Game\obj\Debug\Game.exe
+D:\Game\Game\obj\Debug\Game.pdb
+D:\Game\Game\bin\Debug\Game.exe.config
+D:\Game\Game\bin\Debug\Game.exe
+D:\Game\Game\bin\Debug\Game.pdb
+D:\Game\Game\obj\Debug\MainWindow.baml
+D:\Game\Game\obj\Debug\Page1.baml
+D:\Game\Game\obj\Debug\Game.g.resources
+D:\Game\Game\obj\Debug\Game.Properties.Resources.resources
+D:\Game\Game\obj\Debug\Game.csproj.GenerateResource.cache
+D:\Game\Game\obj\Debug\Game.csproj.CoreCompileInputs.cache
+G:\Game\Game\bin\Debug\fotoVittoria.jpeg
+G:\Game\Game\bin\Debug\videoPerdente.gif
+G:\Game\Game\obj\Debug\Game_Content.g.cs
+D:\Game\Game\bin\Debug\fotoVittoria.jpeg
+D:\Game\Game\bin\Debug\videoPerdente.gif
+D:\Game\Game\obj\Debug\Game_Content.g.cs
